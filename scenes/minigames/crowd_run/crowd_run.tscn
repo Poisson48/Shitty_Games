@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/minigames/crowd_run/crowd_run.gd" id="1_crowd"]
+
+[node name="CrowdRun" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_crowd")
+minigame_id = &"crowd_run"
+display_name = "CROWD RUN"
+tagline = "Une foule bleue, des portes +20, une foule rouge. 0,1 % des joueurs y arrivent."
+duration_limit = 0.0
+star_thresholds = PackedInt32Array(600, 1000, 1400)
+score_cap = 9999

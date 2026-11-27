@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/minigames/_template/template_minigame.gd" id="1_template"]
+
+[node name="TemplateMinigame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_template")
+minigame_id = &"template"
+display_name = "Template"
+tagline = "Point de départ pour les prochains mini-jeux."
+star_thresholds = PackedInt32Array(300, 600, 900)
+score_cap = 2000

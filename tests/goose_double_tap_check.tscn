@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://tests/goose_double_tap_check.gd" id="1_goose"]
+
+[node name="GooseDoubleTapCheck" type="Node"]
+script = ExtResource("1_goose")
